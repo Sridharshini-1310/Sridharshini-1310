@@ -24,6 +24,23 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
+## `D:\SRIDHARSHINI> CONNECT`
+
+<p align="center">
+  <a href="https://github.com/sridharshini-1310">
+    <img src="https://img.shields.io/badge/GITHUB-sridharshini--1310-0A1F17?style=flat-square&labelColor=064E3B&logo=github&logoColor=ECFDF5" alt="GitHub sridharshini-1310" />
+  </a>
+  &nbsp;
+  <a href="https://sridharshini.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-sridharshini.vercel.app-0A1F17?style=flat-square&labelColor=064E3B&logo=vercel&logoColor=D4AF37" alt="Portfolio sridharshini.vercel.app" />
+  </a>
+  &nbsp;
+  <a href="mailto:ssridharshiniofficial@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-ssridharshiniofficial%40gmail.com-0A1F17?style=flat-square&labelColor=064E3B&logo=gmail&logoColor=34D399" alt="Email ssridharshiniofficial@gmail.com" />
+  </a>
+  &nbsp;
+</p>
+
 ## `D:\SRIDHARSHINI> WHOAMI`
 
 I am **Sridharshini S**, a Computer Science and Engineering undergraduate specializing in **Cybersecurity** at **Chennai Institute of Technology**. My work sits at the intersection of **cybersecurity, applied AI, and full-stack engineering**—building practical systems that pair resilient security foundations with intelligent analytics and clean web interfaces.
@@ -44,22 +61,7 @@ CGPA        = 9.07
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## `D:\SRIDHARSHINI> CONNECT`
 
-<p align="center">
-  <a href="https://github.com/sridharshini-1310">
-    <img src="https://img.shields.io/badge/GITHUB-sridharshini--1310-0A1F17?style=flat-square&labelColor=064E3B&logo=github&logoColor=ECFDF5" alt="GitHub sridharshini-1310" />
-  </a>
-  &nbsp;
-  <a href="https://sridharshini.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-sridharshini.vercel.app-0A1F17?style=flat-square&labelColor=064E3B&logo=vercel&logoColor=D4AF37" alt="Portfolio sridharshini.vercel.app" />
-  </a>
-  &nbsp;
-  <a href="mailto:ssridharshiniofficial@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-ssridharshiniofficial%40gmail.com-0A1F17?style=flat-square&labelColor=064E3B&logo=gmail&logoColor=34D399" alt="Email ssridharshiniofficial@gmail.com" />
-  </a>
-  &nbsp;
-</p>
 
 ## `D:\SRIDHARSHINI> HISTORY --EXPERIENCE`
 
