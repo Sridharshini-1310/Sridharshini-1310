@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 184" width="100%" role="img" aria-label="Animated technical skills marquee covering Programming Languages, Frontend, Backend, Databases, Cybersecurity, Development Tools, and Visualization Tools">
+  <title>TOOLBOX.INI — Animated Technical Stack</title>
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050e0a" />
+      <stop offset="100%" stop-color="#091d15" />
+    </linearGradient>
+    <linearGradient id="mBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14532d" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06110c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#06110c" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#081a13" stop-opacity="0" />
+      <stop offset="100%" stop-color="#081a13" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="mOuter">
+      <rect x="1.5" y="1.5" width="897" height="181" rx="12" />
+    </clipPath>
+    <clipPath id="trackClip">
+      <rect x="8" y="34" width="884" height="142" />
+    </clipPath>
+
+    <!-- Track 1 Group: Languages + Frontend + Backend (Width = 1214) -->
+    <g id="row1">
+      <rect x="0" y="0" width="56" height="28" rx="6" fill="#064e3b" />
+      <text x="28" y="18" text-anchor="middle" class="tag">LANG</text>
+
+      <rect x="66" y="0" width="36" height="28" rx="6" class="pill-em" />
+      <text x="84" y="18" text-anchor="middle" class="txt-em">C</text>
+
+      <rect x="112" y="0" width="48" height="28" rx="6" class="pill-em" />
+      <text x="136" y="18" text-anchor="middle" class="txt-em">C++</text>
+
+      <rect x="170" y="0" width="54" height="28" rx="6" class="pill-em" />
+      <text x="197" y="18" text-anchor="middle" class="txt-em">Java</text>
+
+      <rect x="234" y="0" width="68" height="28" rx="6" class="pill-em" />
+      <text x="268" y="18" text-anchor="middle" class="txt-em">Python</text>
+
+      <rect x="312" y="0" width="96" height="28" rx="6" class="pill-em" />
+      <text x="360" y="18" text-anchor="middle" class="txt-em">JavaScript</text>
+
+      <rect x="418" y="0" width="96" height="28" rx="6" class="pill-em" />
+      <text x="466" y="18" text-anchor="middle" class="txt-em">TypeScript</text>
+
+      <rect x="524" y="0" width="80" height="28" rx="6" fill="#064e3b" />
+      <text x="564" y="18" text-anchor="middle" class="tag">FRONTEND</text>
+
+      <rect x="614" y="0" width="62" height="28" rx="6" class="pill-em" />
+      <text x="645" y="18" text-anchor="middle" class="txt-em">HTML5</text>
+
+      <rect x="686" y="0" width="56" height="28" rx="6" class="pill-em" />
+      <text x="714" y="18" text-anchor="middle" class="txt-em">CSS3</text>
+
+      <rect x="752" y="0" width="62" height="28" rx="6" class="pill-em" />
+      <text x="783" y="18" text-anchor="middle" class="txt-em">React</text>
+
+      <rect x="824" y="0" width="108" height="28" rx="6" class="pill-em" />
+      <text x="878" y="18" text-anchor="middle" class="txt-em">Tailwind CSS</text>
+
+      <rect x="942" y="0" width="74" height="28" rx="6" fill="#064e3b" />
+      <text x="979" y="18" text-anchor="middle" class="tag">BACKEND</text>
+
+      <rect x="1026" y="0" width="74" height="28" rx="6" class="pill-em" />
+      <text x="1063" y="18" text-anchor="middle" class="txt-em">Node.js</text>
+
+      <rect x="1110" y="0" width="94" height="28" rx="6" class="pill-em" />
+      <text x="1157" y="18" text-anchor="middle" class="txt-em">Express.js</text>
+    </g>
+
+    <!-- Track 2 Group: Cybersecurity + Databases (Width = 1244) -->
+    <g id="row2">
+      <rect x="0" y="0" width="112" height="28" rx="6" fill="#3a2f0b" stroke="#d4af37" stroke-opacity="0.5" stroke-width="1" />
+      <text x="56" y="18" text-anchor="middle" class="tag-gold">CYBERSECURITY</text>
+
+      <rect x="122" y="0" width="94" height="28" rx="6" class="pill-gold" />
+      <text x="169" y="18" text-anchor="middle" class="txt-gold">Kali Linux</text>
+
+      <rect x="226" y="0" width="62" height="28" rx="6" class="pill-gold" />
+      <text x="257" y="18" text-anchor="middle" class="txt-gold">Linux</text>
+
+      <rect x="298" y="0" width="58" height="28" rx="6" class="pill-gold" />
+      <text x="327" y="18" text-anchor="middle" class="txt-gold">Nmap</text>
+
+      <rect x="366" y="0" width="96" height="28" rx="6" class="pill-gold" />
+      <text x="414" y="18" text-anchor="middle" class="txt-gold">Burp Suite</text>
+
+      <rect x="472" y="0" width="88" height="28" rx="6" class="pill-gold" />
+      <text x="516" y="18" text-anchor="middle" class="txt-gold">Wireshark</text>
+
+      <rect x="570" y="0" width="66" height="28" rx="6" class="pill-gold" />
+      <text x="603" y="18" text-anchor="middle" class="txt-gold">OWASP</text>
+
+      <rect x="646" y="0" width="76" height="28" rx="6" class="pill-gold" />
+      <text x="684" y="18" text-anchor="middle" class="txt-gold">Semgrep</text>
+
+      <rect x="732" y="0" width="80" height="28" rx="6" class="pill-gold" />
+      <text x="772" y="18" text-anchor="middle" class="txt-gold">Gitleaks</text>
+
+      <rect x="822" y="0" width="86" height="28" rx="6" fill="#064e3b" />
+      <text x="865" y="18" text-anchor="middle" class="tag">DATABASES</text>
+
+      <rect x="918" y="0" width="48" height="28" rx="6" class="pill-em" />
+      <text x="942" y="18" text-anchor="middle" class="txt-em">SQL</text>
+
+      <rect x="976" y="0" width="64" height="28" rx="6" class="pill-em" />
+      <text x="1008" y="18" text-anchor="middle" class="txt-em">MySQL</text>
+
+      <rect x="1050" y="0" width="78" height="28" rx="6" class="pill-em" />
+      <text x="1089" y="18" text-anchor="middle" class="txt-em">MongoDB</text>
+
+      <rect x="1138" y="0" width="96" height="28" rx="6" class="pill-em" />
+      <text x="1186" y="18" text-anchor="middle" class="txt-em">PostgreSQL</text>
+    </g>
+
+    <!-- Track 3 Group: Development Tools + Visualization Tools (Width = 924) -->
+    <g id="row3">
+      <rect x="0" y="0" width="86" height="28" rx="6" fill="#064e3b" />
+      <text x="43" y="18" text-anchor="middle" class="tag">DEV TOOLS</text>
+
+      <rect x="96" y="0" width="46" height="28" rx="6" class="pill-em" />
+      <text x="119" y="18" text-anchor="middle" class="txt-em">Git</text>
+
+      <rect x="152" y="0" width="68" height="28" rx="6" class="pill-em" />
+      <text x="186" y="18" text-anchor="middle" class="txt-em">GitHub</text>
+
+      <rect x="230" y="0" width="68" height="28" rx="6" class="pill-em" />
+      <text x="264" y="18" text-anchor="middle" class="txt-em">Docker</text>
+
+      <rect x="308" y="0" width="68" height="28" rx="6" class="pill-em" />
+      <text x="342" y="18" text-anchor="middle" class="txt-em">Vercel</text>
+
+      <rect x="386" y="0" width="114" height="28" rx="6" fill="#3a2f0b" stroke="#d4af37" stroke-opacity="0.5" stroke-width="1" />
+      <text x="443" y="18" text-anchor="middle" class="tag-gold">VISUALIZATION</text>
+
+      <rect x="510" y="0" width="80" height="28" rx="6" class="pill-gold" />
+      <text x="550" y="18" text-anchor="middle" class="txt-gold">Three.js</text>
+
+      <rect x="600" y="0" width="74" height="28" rx="6" class="pill-gold" />
+      <text x="637" y="18" text-anchor="middle" class="txt-gold">Blender</text>
+
+      <rect x="684" y="0" width="82" height="28" rx="6" class="pill-gold" />
+      <text x="725" y="18" text-anchor="middle" class="txt-gold">NetworkX</text>
+
+      <rect x="776" y="0" width="66" height="28" rx="6" class="pill-gold" />
+      <text x="809" y="18" text-anchor="middle" class="txt-gold">Plotly</text>
+
+      <rect x="852" y="0" width="62" height="28" rx="6" class="pill-gold" />
+      <text x="883" y="18" text-anchor="middle" class="txt-gold">PyVis</text>
+    </g>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #ecfdf5; letter-spacing: 0.7px; }
+    .tag-gold { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #e5c158; letter-spacing: 0.7px; }
+    .pill-em { fill: #0a1f17; stroke: #10b981; stroke-opacity: 0.42; stroke-width: 1; }
+    .pill-gold { fill: #0d1d16; stroke: #d4af37; stroke-opacity: 0.42; stroke-width: 1; }
+    .txt-em { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 500; fill: #a7f3d0; }
+    .txt-gold { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 500; fill: #f3e0a2; }
+
+    @keyframes scrollLeft1 {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(-1214px); }
+    }
+    @keyframes scrollRight2 {
+      from { transform: translateX(-1244px); }
+      to   { transform: translateX(0px); }
+    }
+    @keyframes scrollLeft3 {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(-924px); }
+    }
+
+    .anim1 { animation: scrollLeft1 26s linear infinite; }
+    .anim2 { animation: scrollRight2 30s linear infinite; }
+    .anim3 { animation: scrollLeft3 22s linear infinite; }
+  </style>
+
+  <g clip-path="url(#mOuter)">
+    <rect x="1.5" y="1.5" width="897" height="181" fill="url(#mBg)" />
+
+    <!-- Top Console Strip -->
+    <rect x="1.5" y="1.5" width="897" height="30" fill="#040b08" fill-opacity="0.92" />
+    <line x1="1.5" y1="31.5" x2="898.5" y2="31.5" stroke="#14532d" stroke-opacity="0.65" stroke-width="1" />
+    <circle cx="20" cy="16.5" r="3.5" fill="#10b981" />
+    <text x="32" y="20" class="mono" font-size="10.5" fill="#6ee7b7">TOOLBOX.INI · LIVE STREAM</text>
+    <text x="880" y="20" text-anchor="end" class="mono" font-size="10" fill="#d4af37">33 TECHNOLOGIES · 7 DOMAINS</text>
+
+    <!-- Scrolling Marquee Tracks -->
+    <g clip-path="url(#trackClip)">
+      <!-- Track 1 -->
+      <g transform="translate(0, 44)">
+        <g class="anim1">
+          <use href="#row1" xlink:href="#row1" x="0" y="0" />
+          <use href="#row1" xlink:href="#row1" x="1214" y="0" />
+        </g>
+      </g>
+
+      <!-- Track 2 -->
+      <g transform="translate(0, 88)">
+        <g class="anim2">
+          <use href="#row2" xlink:href="#row2" x="0" y="0" />
+          <use href="#row2" xlink:href="#row2" x="1244" y="0" />
+        </g>
+      </g>
+
+      <!-- Track 3 -->
+      <g transform="translate(0, 132)">
+        <g class="anim3">
+          <use href="#row3" xlink:href="#row3" x="0" y="0" />
+          <use href="#row3" xlink:href="#row3" x="924" y="0" />
+        </g>
+      </g>
+
+      <!-- Edge Vignette Fades -->
+      <rect x="8" y="34" width="52" height="142" fill="url(#fadeL)" />
+      <rect x="840" y="34" width="52" height="142" fill="url(#fadeR)" />
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="897" height="181" rx="12" fill="none" stroke="url(#mBorder)" stroke-width="1.3" />
+</svg>

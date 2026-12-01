@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 246" width="100%" role="img" aria-label="SUBAERO — Aerospace Digital Twin and PHM Platform for HAL Tejas Turbojet Engines">
+  <title>SUBAERO — Aerospace Digital Twin &amp; PHM Platform</title>
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06120d" />
+      <stop offset="100%" stop-color="#0b2219" />
+    </linearGradient>
+    <linearGradient id="sBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d" />
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="sAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <clipPath id="sClip">
+      <rect x="1.5" y="1.5" width="437" height="243" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+  </style>
+
+  <g clip-path="url(#sClip)">
+    <rect x="1.5" y="1.5" width="437" height="243" fill="url(#sBg)" />
+    <!-- Top Accent Strip -->
+    <rect x="1.5" y="1.5" width="437" height="3" fill="url(#sAccent)" />
+
+    <!-- Card Header Bar -->
+    <rect x="1.5" y="4.5" width="437" height="30" fill="#040b08" fill-opacity="0.88" />
+    <line x1="1.5" y1="34.5" x2="438.5" y2="34.5" stroke="#14532d" stroke-opacity="0.65" stroke-width="1" />
+    <circle cx="20" cy="19.5" r="3.5" fill="#d4af37" />
+    <text x="31" y="23" class="mono" font-size="10" fill="#6ee7b7" letter-spacing="0.5">02 // HAL TEJAS TURBOJET</text>
+
+    <!-- Repo Badge -->
+    <rect x="342" y="10.5" width="80" height="18" rx="4" fill="#0b281d" stroke="#d4af37" stroke-opacity="0.55" stroke-width="1" />
+    <text x="382" y="22.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#d4af37">REPO ↗</text>
+
+    <!-- Title & Subtitle -->
+    <text x="22" y="62" class="sans" font-size="20" font-weight="700" fill="#ecfdf5" letter-spacing="0.8">SUBAERO</text>
+    <text x="22" y="80" class="mono" font-size="10.5" fill="#34d399">Aerospace Digital Twin &amp; PHM Platform</text>
+
+    <!-- Brief Description -->
+    <text x="22" y="103" class="sans" font-size="11.2" fill="#a7c4b5">Interactive digital twin for HAL Tejas turbojet engines</text>
+    <text x="22" y="118" class="sans" font-size="11.2" fill="#a7c4b5">combining 3D simulation with ML-driven health prognostics.</text>
+
+    <!-- Divider -->
+    <line x1="22" y1="130" x2="418" y2="130" stroke="#14532d" stroke-opacity="0.6" stroke-width="1" />
+
+    <!-- Compact 2-Column Capabilities -->
+    <text x="22" y="148" class="mono" font-size="10" fill="#10b981">▸</text>
+    <text x="33" y="148" class="sans" font-size="10.5" fill="#d1fae5">Interactive 3D visualization</text>
+    <text x="224" y="148" class="mono" font-size="10" fill="#10b981">▸</text>
+    <text x="235" y="148" class="sans" font-size="10.5" fill="#d1fae5">Aero-thermal simulation</text>
+
+    <text x="22" y="166" class="mono" font-size="10" fill="#d4af37">▸</text>
+    <text x="33" y="166" class="sans" font-size="10.5" fill="#d1fae5">ML engine health monitoring</text>
+    <text x="224" y="166" class="mono" font-size="10" fill="#d4af37">▸</text>
+    <text x="235" y="166" class="sans" font-size="10.5" fill="#d1fae5">Remaining Useful Life (RUL)</text>
+
+    <text x="22" y="184" class="mono" font-size="9.5" fill="#6b8f7e">MODULE: TURBOJET DIGITAL TWIN · PREDICTIVE PHM ANALYTICS</text>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(22, 204)">
+      <rect x="0" y="0" width="46" height="21" rx="4" fill="#092117" stroke="#14532d" stroke-width="1" />
+      <text x="23" y="14" text-anchor="middle" class="mono" font-size="9.5" fill="#6ee7b7">React</text>
+
+      <rect x="52" y="0" width="70" height="21" rx="4" fill="#092117" stroke="#14532d" stroke-width="1" />
+      <text x="87" y="14" text-anchor="middle" class="mono" font-size="9.5" fill="#6ee7b7">TypeScript</text>
+
+      <rect x="128" y="0" width="58" height="21" rx="4" fill="#092117" stroke="#d4af37" stroke-opacity="0.4" stroke-width="1" />
+      <text x="157" y="14" text-anchor="middle" class="mono" font-size="9.5" fill="#e5c158">Three.js</text>
+
+      <rect x="192" y="0" width="48" height="21" rx="4" fill="#092117" stroke="#14532d" stroke-width="1" />
+      <text x="216" y="14" text-anchor="middle" class="mono" font-size="9.5" fill="#6ee7b7">Python</text>
+
+      <rect x="246" y="0" width="54" height="21" rx="4" fill="#092117" stroke="#14532d" stroke-width="1" />
+      <text x="273" y="14" text-anchor="middle" class="mono" font-size="9.5" fill="#6ee7b7">FastAPI</text>
+
+      <rect x="306" y="0" width="84" height="21" rx="4" fill="#092117" stroke="#d4af37" stroke-opacity="0.4" stroke-width="1" />
+      <text x="348" y="14" text-anchor="middle" class="mono" font-size="9.5" fill="#e5c158">Scikit-learn</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="437" height="243" rx="12" fill="none" stroke="url(#sBorder)" stroke-width="1.3" />
+</svg>
