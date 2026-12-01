@@ -145,7 +145,6 @@ CGPA        = 9.07
     <img src="https://img.shields.io/badge/EMAIL-ssridharshiniofficial%40gmail.com-0A1F17?style=flat-square&labelColor=064E3B&logo=gmail&logoColor=34D399" alt="Email ssridharshiniofficial@gmail.com" />
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=sridharshini-1310&label=VIEWS&color=059669&style=flat-square" alt="Profile views counter for sridharshini-1310" />
 </p>
 
 <p align="center">
