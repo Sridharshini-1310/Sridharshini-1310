@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%" role="img" aria-label="Sridharshini S — Cybersecurity, Applied AI, and Full-Stack Engineering — Building Ideas Into Reality">
+  <title>Sridharshini S — Cybersecurity · Applied AI · Full-Stack Engineering</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050e0a" />
+      <stop offset="55%" stop-color="#081a13" />
+      <stop offset="100%" stop-color="#0a241a" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.65" />
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="65%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#d4af37" />
+    </linearGradient>
+
+    <radialGradient id="emeraldGlow" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#065f46" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050e0a" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="goldGlow" cx="15%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#050e0a" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="gridPattern" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#10b981" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="windowClip">
+      <rect x="2" y="2" width="896" height="261" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Window Container -->
+  <g clip-path="url(#windowClip)">
+    <rect x="2" y="2" width="896" height="261" fill="url(#bgGrad)" />
+    <rect x="2" y="2" width="896" height="261" fill="url(#gridPattern)" />
+    <rect x="2" y="2" width="896" height="261" fill="url(#emeraldGlow)" />
+    <rect x="2" y="2" width="896" height="261" fill="url(#goldGlow)" />
+
+    <!-- Terminal Title Bar -->
+    <rect x="2" y="2" width="896" height="36" fill="#040b08" fill-opacity="0.92" />
+    <line x1="2" y1="38" x2="898" y2="38" stroke="#14532d" stroke-opacity="0.7" stroke-width="1" />
+
+    <!-- Minimal Window Dots (Forest / Emerald / Gold) -->
+    <circle cx="26" cy="20" r="5" fill="#14532d" />
+    <circle cx="44" cy="20" r="5" fill="#10b981" />
+    <circle cx="62" cy="20" r="5" fill="#d4af37" />
+
+    <!-- Title Bar Path -->
+    <text x="84" y="24" class="mono" font-size="11.5" fill="#6b8f7e" letter-spacing="0.4">D:\SRIDHARSHINI — profile.terminal</text>
+
+    <!-- Online Indicator Pill -->
+    <rect x="782" y="10" width="96" height="20" rx="10" fill="#092117" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="797" cy="20" r="3.5" fill="#10b981" class="pulse" />
+    <text x="808" y="24" class="mono" font-size="10.5" font-weight="600" fill="#6ee7b7" letter-spacing="0.8">ACTIVE</text>
+
+    <!-- Decorative Right-Side Terminal Telemetry Motif -->
+    <g opacity="0.22" stroke="#10b981" fill="none" stroke-width="1">
+      <polygon points="790,74 832,98 832,146 790,170 748,146 748,98" />
+      <polygon points="790,90 818,106 818,138 790,154 762,138 762,106" stroke="#d4af37" />
+      <circle cx="790" cy="122" r="4" fill="#10b981" stroke="none" />
+      <line x1="790" y1="74" x2="790" y2="90" />
+      <line x1="790" y1="154" x2="790" y2="170" />
+      <line x1="748" y1="98" x2="762" y2="106" />
+      <line x1="818" y1="138" x2="832" y2="146" />
+    </g>
+
+    <!-- Terminal Command Line -->
+    <text x="36" y="74" class="mono" font-size="13.5" fill="#d4af37" font-weight="600">D:\SRIDHARSHINI&gt;</text>
+    <text x="176" y="74" class="mono" font-size="13.5" fill="#6ee7b7">INIT --IDENTITY</text>
+
+    <!-- Name -->
+    <text x="36" y="128" class="sans" font-size="40" font-weight="700" fill="#ecfdf5" letter-spacing="1.6">SRIDHARSHINI S</text>
+
+    <!-- Emerald-to-Gold Accent Underline -->
+    <rect x="36" y="140" width="210" height="3" rx="1.5" fill="url(#accentRule)" />
+
+    <!-- Professional Identity -->
+    <text x="36" y="170" class="mono" font-size="14.5" font-weight="500" fill="#34d399" letter-spacing="0.4">Cybersecurity  ·  Applied AI  ·  Full-Stack Engineering</text>
+
+    <!-- Tagline with Blinking Cursor -->
+    <text x="36" y="199" class="mono" font-size="13.5" fill="#a7c4b5">&gt; Building Ideas Into Reality.</text>
+    <rect x="284" y="186" width="8" height="15" rx="1" fill="#10b981" class="cursor" />
+
+    <!-- Bottom Status Bar -->
+    <line x1="2" y1="224" x2="898" y2="224" stroke="#14532d" stroke-opacity="0.6" stroke-width="1" />
+    <rect x="2" y="225" width="896" height="38" fill="#040b08" fill-opacity="0.72" />
+
+    <text x="36" y="248" class="mono" font-size="11.5" fill="#6ee7b7">B.E. CSE – Cybersecurity</text>
+    <text x="220" y="248" class="mono" font-size="11.5" fill="#14532d">|</text>
+    <text x="236" y="248" class="mono" font-size="11.5" fill="#a7c4b5">Chennai Institute of Technology</text>
+    <text x="476" y="248" class="mono" font-size="11.5" fill="#14532d">|</text>
+    <text x="492" y="248" class="mono" font-size="11.5" fill="#d4af37" font-weight="600">CGPA 9.07</text>
+
+    <text x="864" y="248" text-anchor="end" class="mono" font-size="11" fill="#6b8f7e">@sridharshini-1310</text>
+  </g>
+
+  <!-- Outer Crisp Gradient Border -->
+  <rect x="2" y="2" width="896" height="261" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>
