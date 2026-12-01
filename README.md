@@ -127,22 +127,6 @@ CGPA        = 9.07
 </p>
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sridharshini-1310&theme=merko"
-    alt="Sridharshini S GitHub Contribution Activity Graph"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="./profile-3d-contrib/profile-night-green.svg"
-    alt="Sridharshini S 3D GitHub Contribution Graph in Forest Green Theme"
-    width="100%"
-  />
-</p>
-
-<p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
