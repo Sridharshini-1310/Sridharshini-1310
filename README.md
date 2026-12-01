@@ -44,6 +44,23 @@ CGPA        = 9.07
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
+## `D:\SRIDHARSHINI> CONNECT`
+
+<p align="center">
+  <a href="https://github.com/sridharshini-1310">
+    <img src="https://img.shields.io/badge/GITHUB-sridharshini--1310-0A1F17?style=flat-square&labelColor=064E3B&logo=github&logoColor=ECFDF5" alt="GitHub sridharshini-1310" />
+  </a>
+  &nbsp;
+  <a href="https://sridharshini.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-sridharshini.vercel.app-0A1F17?style=flat-square&labelColor=064E3B&logo=vercel&logoColor=D4AF37" alt="Portfolio sridharshini.vercel.app" />
+  </a>
+  &nbsp;
+  <a href="mailto:ssridharshiniofficial@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-ssridharshiniofficial%40gmail.com-0A1F17?style=flat-square&labelColor=064E3B&logo=gmail&logoColor=34D399" alt="Email ssridharshiniofficial@gmail.com" />
+  </a>
+  &nbsp;
+</p>
+
 ## `D:\SRIDHARSHINI> HISTORY --EXPERIENCE`
 
 > **Secretary – Club Asymmetric** &nbsp;·&nbsp; `Present`
@@ -130,22 +147,7 @@ CGPA        = 9.07
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## `D:\SRIDHARSHINI> CONNECT`
 
-<p align="center">
-  <a href="https://github.com/sridharshini-1310">
-    <img src="https://img.shields.io/badge/GITHUB-sridharshini--1310-0A1F17?style=flat-square&labelColor=064E3B&logo=github&logoColor=ECFDF5" alt="GitHub sridharshini-1310" />
-  </a>
-  &nbsp;
-  <a href="https://sridharshini.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-sridharshini.vercel.app-0A1F17?style=flat-square&labelColor=064E3B&logo=vercel&logoColor=D4AF37" alt="Portfolio sridharshini.vercel.app" />
-  </a>
-  &nbsp;
-  <a href="mailto:ssridharshiniofficial@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-ssridharshiniofficial%40gmail.com-0A1F17?style=flat-square&labelColor=064E3B&logo=gmail&logoColor=34D399" alt="Email ssridharshiniofficial@gmail.com" />
-  </a>
-  &nbsp;
-</p>
 
 <p align="center">
   <img
